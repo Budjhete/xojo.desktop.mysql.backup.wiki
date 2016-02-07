@@ -1,0 +1,12 @@
+# Welcome to the xojo.desktop.mysql.backup wiki!
+
+## How to install
+
+* Copy the MySQL_Backup.xojo_code CLASS into your project
+* Made an instance of this class on your window
+* Connect to  your database and pass it to the instance
+* Call the method BackupNow on your instance.
+
+if you need more details please email me
+
+PS : you can see the exemple project xojo.desktop.mysql.backup.xojo_project
