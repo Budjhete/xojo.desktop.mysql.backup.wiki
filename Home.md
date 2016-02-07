@@ -5,8 +5,12 @@
 * Copy the MySQL_Backup.xojo_code CLASS into your project
 * Made an instance of this class on your window
 * Connect to  your database and pass it to the instance
+
 `dim myDB as MySQLCommunityServer`
+`do your connection...`
 `mMySQL_Backup.mDatabase = yourdb`
+`mMySQL_Backup.BackupNow`
+
 * Call the method BackupNow on your instance.
 
 if you need more details please [email me](mailto:etienne@kanjo.ca)
