@@ -7,8 +7,11 @@
 * Connect to  your database and pass it to the instance
 
 `dim myDB as MySQLCommunityServer`
+
 `do your connection...`
+
 `mMySQL_Backup.mDatabase = yourdb`
+
 `mMySQL_Backup.BackupNow`
 
 * Call the method BackupNow on your instance.
