@@ -12,9 +12,9 @@
 
 `mMySQL_Backup.mDatabase = yourdb`
 
-`mMySQL_Backup.BackupNow`
-
 * Call the method BackupNow on your instance.
+
+`mMySQL_Backup.BackupNow`
 
 if you need more details please [email me](mailto:etienne@kanjo.ca)
 
